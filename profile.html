@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAHAYA - User Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <header>
+        <h1>SAHAYA</h1>
+        <p>Your Profile - Manage your account, orders, and preferences</p>
+    </header>
+
+    <div class="profile-container">
+        <aside class="profile-sidebar">
+            <ul>
+                <li class="active" onclick="showTab('personal')">Personal Info</li>
+                <li onclick="showTab('address')">Address Info</li>
+                <li onclick="showTab('payment')">Payment & Wallet</li>
+                <li onclick="showTab('orders')">Order History</li>
+                <li onclick="showTab('loyalty')">Loyalty & Rewards</li>
+                <li onclick="showTab('behavior')">App Behavior</li>
+                <li onclick="showTab('security')">Device & Security</li>
+                <li class="logout-btn" onclick="logout()">Logout</li>
+            </ul>
+        </aside>
+
+        <main class="profile-content">
+            <!-- Personal Information -->
+            <section id="personal" class="tab active">
+                <h2>Personal Information</h2>
+
+                <div class="profile-pic-container">
+                    <img id="profilePreview" src="https://via.placeholder.com/150" alt="Profile Picture">
+                    <input type="file" id="profileImageInput" accept="image/*">
+                    <label for="profileImageInput" class="upload-btn">Upload Photo</label>
+                </div>
+
+                <label>Name:</label>
+                <input type="text" placeholder="John Doe">
+
+                <label>Phone Number:</label>
+                <input type="tel" placeholder="+91 9876543210">
+
+                <label>Email ID:</label>
+                <input type="email" placeholder="example@gmail.com">
+            </section>
+
+            <!-- Address Information -->
+            <section id="address" class="tab">
+                <h2>Address Information</h2>
+                <label>Saved Addresses:</label>
+                <textarea placeholder="Home, Work, Other..."></textarea>
+
+                <label>Delivery Instructions:</label>
+                <textarea placeholder="Leave at door, call on arrival..."></textarea>
+
+                <button>Detect My Location</button>
+            </section>
+
+            <!-- Payment & Wallet -->
+            <section id="payment" class="tab">
+                <h2>Payment & Wallet</h2>
+                <p><strong>Saved Payment Methods:</strong></p>
+                <ul>
+                    <li>Credit Card **** 1234</li>
+                    <li>UPI: johndoe@upi</li>
+                </ul>
+                <p><strong>Wallet Balance:</strong> ₹500</p>
+                <p><strong>Offers:</strong> 2 Active</p>
+            </section>
+
+            <!-- Order History -->
+            <section id="orders" class="tab">
+                <h2>Order History & Preferences</h2>
+                <p>Previous Orders: Veggie Meals, Sandwiches</p>
+                <p>Favorite Restaurants: Kongu Hostel Canteen</p>
+                <p>Cuisine Preferences: Indian, Italian</p>
+                <p>Dietary Preferences: Vegetarian</p>
+            </section>
+
+            <!-- Loyalty & Rewards -->
+            <section id="loyalty" class="tab">
+                <h2>Loyalty & Reward Data</h2>
+                <p>Coupons Available: 2</p>
+                <p>Reward Points: 350</p>
+                <p>Referrals: 3 Sent, 2 Earned</p>
+            </section>
+
+            <!-- App Behavior -->
+            <section id="behavior" class="tab">
+                <h2>Behavioral & App Interaction</h2>
+                <p>Restaurants Browsed: 15</p>
+                <p>Ratings & Reviews Given: 5</p>
+                <p>Feedback Submitted: 1</p>
+            </section>
+
+            <!-- Security -->
+            <section id="security" class="tab">
+                <h2>Device & Security</h2>
+                <p>Device: Android</p>
+                <p>Last Login: Today</p>
+                <p>Notifications: Enabled</p>
+            </section>
+        </main>
+    </div>
+
+    <script src="profile.js"></script>
+</body>
+</html>

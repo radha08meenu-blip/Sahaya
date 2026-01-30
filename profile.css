@@ -1,0 +1,166 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+   background-image: url(bacak.jpeg);
+  background-repeat: no-repeat;
+  background-size:cover;
+    color: #2f7a4e;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+}
+
+header p {
+    font-size: 1.1rem;
+}
+
+/* Layout */
+.profile-container {
+    display: flex;
+    min-height: 80vh;
+}
+
+/* Sidebar */
+.profile-sidebar {
+    width: 220px;
+    background-color: #ffffff;
+    border-right: 1px solid #ccc;
+}
+
+.profile-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.profile-sidebar li {
+    padding: 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+    transition: 0.2s;
+}
+
+.profile-sidebar li:hover,
+.profile-sidebar li.active {
+    background-color: #4caf50;
+    color: white;
+}
+
+/* Logout button style */
+.logout-btn {
+    background-color: #ff5252;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.logout-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* Content */
+.profile-content {
+    flex: 1;
+    padding: 20px 30px;
+}
+
+.tab {
+    display: none;
+}
+
+.tab.active {
+    display: block;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0 14px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #4caf50;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #3e8e41;
+}
+
+/* Profile Picture */
+.profile-pic-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-pic-container img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #4caf50;
+    margin-bottom: 10px;
+}
+
+#profileImageInput {
+    display: none;
+}
+
+.upload-btn {
+    background-color: #4caf50;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+
+.upload-btn:hover {
+    background-color: #3e8e41;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .profile-container {
+        flex-direction: column;
+    }
+
+    .profile-sidebar {
+        width: 100%;
+        display: flex;
+        overflow-x: auto;
+    }
+
+    .profile-sidebar ul {
+        display: flex;
+    }
+
+    .profile-sidebar li {
+        flex: 1;
+        text-align: center;
+        white-space: nowrap;
+    }
+}

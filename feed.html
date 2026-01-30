@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SAHAYA - Food Feed</title>
+  <link rel="stylesheet" href="feed.css">
+</head>
+<body>
+
+<header class="top-bar">
+  <h2>SAHAYA FOOD FEED</h2>
+  <button onclick="goProfile()">Profile</button>
+</header>
+
+<!-- FOOD POSTS FEED -->
+<div class="feed-container">
+
+  <!-- POST 1 -->
+  <div class="post-card">
+    <img src="sambar.jpg" alt="Food Image">
+    <h3>Vegetable Rice & Curry</h3>
+    <p><b>Ingredients:</b> Rice, vegetables, spices</p>
+    <p><b>Allergens:</b> None</p>
+    <p class="tags">#freshfood #sahaya #ngo</p>
+
+    <div class="actions">
+      <button onclick="likePost(this)">❤️ Like</button>
+      <button onclick="orderFood()">🍽 Order</button>
+      <button onclick="sharePost()">🔗 Share</button>
+    </div>
+
+    <input type="text" placeholder="Write feedback..." class="feedback">
+  </div>
+
+  <!-- POST 2 -->
+  <div class="post-card">
+    <img src="chapathi.jpeg" alt="Food Image">
+    <h3>Chapati & Vegetable Kurma</h3>
+    <p><b>Ingredients:</b> Wheat, vegetables</p>
+    <p><b>Allergens:</b> Gluten</p>
+    <p class="tags">#foodshare #sahaya</p>
+
+    <div class="actions">
+      <button onclick="likePost(this)">❤️ Like</button>
+      <button onclick="orderFood()">🍽 Order</button>
+      <button onclick="sharePost()">🔗 Share</button>
+    </div>
+
+    <input type="text" placeholder="Write feedback..." class="feedback">
+  </div>
+
+  <!-- POST 3 -->
+  <div class="post-card">
+    <img src="curd .jpeg" alt="Food Image">
+    <h3>Curd Rice & Potato Fry</h3>
+    <p><b>Ingredients:</b> Rice, vegetables, spices</p>
+    <p><b>Allergens:</b> None</p>
+    <p class="tags">#freshfood #sahaya #ngo</p>
+
+    <div class="actions">
+      <button onclick="likePost(this)">❤️ Like</button>
+      <button onclick="orderFood()">🍽 Order</button>
+      <button onclick="sharePost()">🔗 Share</button>
+    </div>
+
+    <input type="text" placeholder="Write feedback..." class="feedback">
+  </div>
+
+  <!-- POST 4 -->
+  <div class="post-card">
+    <img src="egg.jpeg" alt="Food Image">
+    <h3>Egg Biriyani</h3>
+    <p><b>Ingredients:</b> Rice, vegetables, spices</p>
+    <p><b>Allergens:</b> None</p>
+    <p class="tags">#freshfood #sahaya #ngo</p>
+
+    <div class="actions">
+      <button onclick="likePost(this)">❤️ Like</button>
+      <button onclick="orderFood()">🍽 Order</button>
+      <button onclick="sharePost()">🔗 Share</button>
+    </div>
+
+    <input type="text" placeholder="Write feedback..." class="feedback">
+  </div>
+
+  <!-- POST 5 -->
+  <div class="post-card">
+    <img src="idli.jpeg" alt="Food Image">
+    <h3>Idli and Chutney</h3>
+    <p><b>Ingredients:</b> Dough, vegetables, spices</p>
+    <p><b>Allergens:</b> None</p>
+    <p class="tags">#freshfood #sahaya #ngo</p>
+
+    <div class="actions">
+      <button onclick="likePost(this)">❤️ Like</button>
+      <button onclick="orderFood()">🍽 Order</button>
+      <button onclick="sharePost()">🔗 Share</button>
+    </div>
+
+    <input type="text" placeholder="Write feedback..." class="feedback">
+  </div>
+
+  <!-- POST 6 -->
+  <div class="post-card">
+    <img src="noodels.jpeg" alt="Food Image">
+    <h3>Vegetable Noodles</h3>
+    <p><b>Ingredients:</b> Noodles, vegetables, spices</p>
+    <p><b>Allergens:</b> None</p>
+    <p class="tags">#freshfood #sahaya #ngo</p>
+
+    <div class="actions">
+      <button onclick="likePost(this)">❤️ Like</button>
+      <button onclick="orderFood()">🍽 Order</button>
+      <button onclick="sharePost()">🔗 Share</button>
+    </div>
+
+    <input type="text" placeholder="Write feedback..." class="feedback">
+  </div>
+
+  <!-- POST 7 -->
+  <div class="post-card">
+    <img src="puttu.jpeg" alt="Food Image">
+    <h3>Puttu & Kadala Curry</h3>
+    <p><b>Ingredients:</b> Rice flour, chickpeas, spices</p>
+    <p><b>Allergens:</b> None</p>
+    <p class="tags">#freshfood #sahaya #ngo</p>
+
+    <div class="actions">
+      <button onclick="likePost(this)">❤️ Like</button>
+      <button onclick="orderFood()">🍽 Order</button>
+      <button onclick="sharePost()">🔗 Share</button>
+    </div>
+
+    <input type="text" placeholder="Write feedback..." class="feedback">
+  </div>
+
+  <!-- POST 8 -->
+  <div class="post-card">
+    <img src="sandwich.jpeg" alt="Food Image">
+    <h3>Veg Sandwich</h3>
+    <p><b>Ingredients:</b> Bread, vegetables, cheese</p>
+    <p><b>Allergens:</b> Dairy, Gluten</p>
+    <p class="tags">#freshfood #sahaya #ngo</p>
+
+    <div class="actions">
+      <button onclick="likePost(this)">❤️ Like</button>
+      <button onclick="orderFood()">🍽 Order</button>
+      <button onclick="sharePost()">🔗 Share</button>
+    </div>
+
+    <input type="text" placeholder="Write feedback..." class="feedback">
+  </div>
+
+  <!-- POST 9 -->
+  <div class="post-card">
+    <img src="pongal.jpeg" alt="Food Image">
+    <h3>Ven Pongal</h3>
+    <p><b>Ingredients:</b> Rice, lentils, spices</p>
+    <p><b>Allergens:</b> None</p>
+    <p class="tags">#freshfood #sahaya #ngo</p>
+
+    <div class="actions">
+      <button onclick="likePost(this)">❤️ Like</button>
+      <button onclick="orderFood()">🍽 Order</button>
+      <button onclick="sharePost()">🔗 Share</button>
+    </div>
+
+    <input type="text" placeholder="Write feedback..." class="feedback">
+  </div>
+
+  <!-- POST 10 -->
+  <div class="post-card">
+    <img src="kichadi.jpeg" alt="Food Image">
+    <h3>Khichadi</h3>
+    <p><b>Ingredients:</b> Rice, lentils, vegetables, spices</p>
+    <p><b>Allergens:</b> None</p>
+    <p class="tags">#freshfood #sahaya #ngo</p>
+
+    <div class="actions">
+      <button onclick="likePost(this)">❤️ Like</button>
+      <button onclick="orderFood()">🍽 Order</button>
+      <button onclick="sharePost()">🔗 Share</button>
+    </div>
+
+    <input type="text" placeholder="Write feedback..." class="feedback">
+  </div>
+
+</div>
+
+</div>
+
+<script src="feed.js"></script>
+</body>
+</html>

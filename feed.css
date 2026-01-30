@@ -1,0 +1,88 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-image: url(bacak.jpeg);
+  background-repeat: no-repeat;
+  background-size:cover;
+  margin: 0;
+  padding: 0;
+  color: #030505;
+}
+
+.top-bar {
+  background: #1f493b;
+  color: rgb(249, 252, 244);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-bar button {
+  background: rgb(162, 224, 171);
+  color: #1f7a5c;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.feed-container {
+  padding: 55px 30%;
+}
+
+.post-card {
+  background: white;
+  border-radius: 16px;
+  padding: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+.post-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.post-card h3 {
+  color: #1f7a5c;
+  margin-bottom: 6px;
+}
+
+.tags {
+  color: #1f7a5c;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.actions button {
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  background: #dff5ea;
+  color: #1f7a5c;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.actions button:hover {
+  background: #1f7a5c;
+  color: white;
+}
+
+.feedback {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #bcded1;
+}
+
+
